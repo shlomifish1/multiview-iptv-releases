@@ -2,24 +2,24 @@
   "schema": 1,
   "releases": {
     "android-armeabi-v7a": {
-      "build": 1007,
-      "version": "0.2.5",
-      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.5/MultiView-IPTV-0.2.5-ANDROID-TV-TABLET-PHONE-ARM32.apk"
+      "build": 1008,
+      "version": "0.2.6",
+      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.6/MultiView-IPTV-0.2.6-ANDROID-TV-TABLET-PHONE-ARM32.apk"
     },
     "android-arm64-v8a": {
-      "build": 2007,
-      "version": "0.2.5",
-      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.5/MultiView-IPTV-0.2.5-ANDROID-TV-TABLET-PHONE-ARM64.apk"
+      "build": 2008,
+      "version": "0.2.6",
+      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.6/MultiView-IPTV-0.2.6-ANDROID-TV-TABLET-PHONE-ARM64.apk"
     },
     "android-x86_64": {
-      "build": 4007,
-      "version": "0.2.5",
-      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.5/MultiView-IPTV-0.2.5-ANDROID-TV-TABLET-PHONE-X86-64.apk"
+      "build": 4008,
+      "version": "0.2.6",
+      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.6/MultiView-IPTV-0.2.6-ANDROID-TV-TABLET-PHONE-X86-64.apk"
     },
     "windows-x64": {
-      "build": 6,
-      "version": "0.2.4",
-      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.4/MultiView-IPTV-0.2.4-WINDOWS-PC-X64-SETUP.exe"
+      "build": 8,
+      "version": "0.2.6",
+      "url": "https://github.com/shlomifish1/multiview-iptv-releases/releases/download/v0.2.6/MultiView-IPTV-0.2.6-WINDOWS-PC-X64-SETUP.exe"
     }
   }
 }
